@@ -1,0 +1,1 @@
+var e=[`CADASTRADA`,`RECEBIDA`,`ALOCADA`,`SEQUENCIADA`,`LAUDADA`,`DESCARTADA`];var t=[`URGENTE`,`ROTINA`,`PESQUISA`];var r=[`LIG`,`RAP`];export{r as n,t as r,e as t};
