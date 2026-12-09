@@ -1,0 +1,7 @@
+ - as implementações deverão utilizar os componentes obrigatórios  existentes no sistema: statuswriter, reservationrecorder, guardfacts, fingerprints e faultpoint, conforme aplicavel a cada funcionalidade.
+ - as alterações de estados das amostras deverao ser utilizadas exclusivamente por meio do componente statuswriter.
+ - os registros das linhas de reserva deverão ser realizados exclusivamente por meio de ReservationRecorder.
+ - os mecanismos de instrumentação e simulação de falhas existentes no sistema deverão ser preservados.
+ - o estudantre é responsácvel por investigar o código-fontr, identificar os demais componentes necessários, compreender seus contratos e utilizá-los adequadamente.
+ - a escolha dos algoritmos, das estruturas de dados e das estratégias de implementação é repsonsabilidade do estudantes.
+ - independente da abordagem adotada, as implementações deverãoatender integralmente aos requisitos funcionais e não funcionais, às restrições de desempenho e aos critérios de consistencia estabelecidos.
