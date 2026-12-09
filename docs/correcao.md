@@ -1,0 +1,7 @@
+- a nota é calculada automaticamente em ambiente isolado e sem rede: tarefa 1 (17 pontos), tarefa 2 (19), tarefa 3(17), tarefa 4(17), tarefa 5(15) e seus testes avaliados por mutação (10)
+- em cada tarefa a nota sera proporcional a quantidade de testes ocultos aprovados. os testes avaliarão o atendimento aos requisitos funinais e nao funcionais estabelecidos nesta avaliação, iincluindo diferentes combinações , situações excepcionais, casos de borda, consistencia, concorrencia, atomicidade, idempotencia e desempenho.
+- os cenarios utilizados na correção automatica nao serao previamente disponibilizados. as implementações deverao ser generalizaveis, funcionando corretamente diante de diferentes configurações e conjuntos de dados que respeitem os contratos do sistema
+quando os requisitos admitirem multiplas solucoes corretas  qualquer implementaçao que satisfaça integralmente os criterios estabelecidos será aceita, independentemente dos algoritmos, das estrutuas de dados e das estrategias de implementação utilizados.
+- seus testes (candidato/) precisam passar 100% numa implementaçãpcorreta de referencia; senao, valem 0. depois, roam contra versoes de referencia com defeitos plantados, e a nota é 10 x (defetos detectados/defeitos avaliados).
+- se as 5 classes nao compilarem junto com a versão oficial, os testes ocultos valem 0.
+- intervalos de tempo são semiabertos [início, fim).

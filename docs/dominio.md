@@ -1,0 +1,8 @@
+- sample: codigo, prioridade (Priority.rank(): 1 = URGENTE, 2 = ROTINA, 3 = PESQUISA), protocolo (LIG ou RAP), coleta, laboratorio e status (CADASTRADA, RECEBIDA, ALOCADA,  SEQUENCIADA, LAUDADA e DESCARTADA).
+- CustodyEvent: eventos encadeados por hash pelo CustodyLedger. Cada evento tem seq, eventId (identificador logico), canonVersion (1 = legado, 2 = atual, ver CanonicalFormat),  ator, ação, instante, temperatura, prevhash e hash. Eventos com ação STATUS: < X > registram mudança de status.
+- custodycheckpoint: ancora confiavel externa (seq e hash) de uma amostra.
+- reagent: fimilia de reagente (so o codigo). ReagentLot: lote com codigo, estoque, validade (expiresOn) e as familias que atende. ReagentReservation: linha de reserva (reuquisição, famiia, lote, unidades).
+- statustransition: pares (origem e destino)permitidos e a expressao de guard de cada par. É a unica fonte de verdade sobre transições.
+- barcode: BC01 a BC96 com quimica LIG, RAP ou UNI e bloqueio. BarcodeRestriction: barcode proibido para uma amostra especifica.
+- LabCalendar: fuso, expediente, pausa opiconal e SLA de cada laboratorio. holiday: feroado global ( laboratio nulo) ou de um laboratorio. Suspensiion: intervaço em que o relor=gio da amostra fica parado.
+- operationrecord: registro de operações idempotentes. O operationID é o único no sistema inteiro, entre todos od tipos de operaçãp.

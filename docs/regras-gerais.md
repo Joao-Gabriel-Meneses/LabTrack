@@ -1,0 +1,9 @@
+- as 5 classes de tarefa em /service (custodychainverifier, runplateallocator, samplestatemachine, reagentereservationservice, turnaroundreportservice). pode criar metodos, classes internas e campos e mudar anotações nessas classe. NÃO altere a assinatura dos metodos publicos nem o construtor da turnaroundreportservice, que deve continuar dependendo de chainauditor, e não da classe concreta.
+- novas classes no pacote com.labtrack.service.apoio (opcional)
+- testes em src/test/java/com/labtrack/candidato/
+- todo o resto é protegido. na correção o projeto é remontadoa partir da versao ofivialaproveitsando apenas os arquivos acima. Qualquer alteração em arquivo protegido (inclusive pom.xml e data.sql) é descartada.
+- nas cinco classes autorizadas é permitida a criação de metodos, campos e classes internas, assim como a alteração de anotações existente ou a inclusao de novas.
+- as assinaturas dos metodos publicos existentes deverao ser preservadas. o construtor da classe turnaroundreportservice tambem deverá ser preservado, mantendo sua dependencia na interface chainauditor, e nao de um aimplementação concreta.
+- todos os demais arquivos e componentes do projeto sao protegidos e nao poderão ser modificados para fim de corração.
+- duarante a correção automatica , o projeto sera reconstruido a partir da versao oficial disponibilizada pelo professor incorporando exclusivamente os arquivos autorizados desenvolvidos ou modificados pelo estudante.
+- quaisquer alterações realizadas em arquivos não autorizados, incluindo configurações, dependencias , entidades, repositorios, controladores, componentes, componentes auxiiares existentes, testes publicos. pom.xml e data.sql serão desconsideradas.
